@@ -1,0 +1,13 @@
+s = input("Enter a string: ")
+
+print(f"Original String = {s}")
+print(f"First Character = {s[0]}")
+print(f"Last Character = {s[-1]}")
+print(f"First 5 Characters = {s[:5]}")
+print(f"Last 5 Characters = {s[-5:]}")
+print(f"Characters from Index 2 to 6 = {s[2:7]}")
+print(f"Characters from Index 3 to End = {s[3:]}")
+print(f"Characters from Start to Index 4 = {s[:5]}")
+print(f"Every Second Character = {s[::2]}")
+print(f"Reverse String = {s[::-1]}")
+print(f"Middle Characters = {s[1:-1]}")
